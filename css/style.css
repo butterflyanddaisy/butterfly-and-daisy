@@ -99,7 +99,7 @@ h3 {
 .section-intro,
 .sales-subtitle,
 .site-footer p {
-  color: var(--slate);
+    color: var(--slate);
 }
 
 /* --------------------------------------------------------------------------
@@ -289,13 +289,14 @@ h3 {
 }
 
 .sales-subtitle {
-  text-align: center;
-  font-family: 'Inter', sans-serif;
-  font-style: normal;
-  font-size: 1rem;
-  color: var(--slate); /* Changed from var(--text) to match your slate-blue headings */
-  max-width: 700px;
-  margin: 0 auto 34px;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-style: normal;
+    font-size: 1rem;
+    color: var(--slate);
+    /* Changed from var(--text) to match your slate-blue headings */
+    max-width: 700px;
+    margin: 0 auto 34px;
 }
 
 .sales-grid {
@@ -504,14 +505,15 @@ h3 {
     }
 
     .sales-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
     }
 
     .hero-tile {
         grid-column: 1 / -1;
-        aspect-ratio: 2 / 1;
+        aspect-ratio: 3 / 1;
     }
+
 
     .sales-board {
         padding: 18px;
