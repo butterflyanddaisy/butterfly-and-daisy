@@ -12,7 +12,7 @@ content:
         label: Header — Subtitle ("Modern Scandi-inspired repeats...")
         type: string
       - name: bannerImage
-        label: Top 8-Strip Pattern Banner
+        label: Top 8-Strip Pattern Banner (2400 × 650 px, wide banner)
         type: image
       - name: collections
         label: Collections & Room Mockups
@@ -32,13 +32,13 @@ content:
             label: Designs for Everyday Spaces — Intro Text
             type: text
           - name: mockupHero
-            label: Designs for Everyday Spaces — Left Square Photo
+            label: Designs for Everyday Spaces — Left Square Photo (1000 × 1000 px, 1:1 square)
             type: image
           - name: mockupCoordinate
-            label: Designs for Everyday Spaces — Middle Square Photo
+            label: Designs for Everyday Spaces — Middle Square Photo (1000 × 1000 px, 1:1 square)
             type: image
           - name: mockupBlender
-            label: Designs for Everyday Spaces — Right Square Photo
+            label: Designs for Everyday Spaces — Right Square Photo (1000 × 1000 px, 1:1 square)
             type: image
           - name: boardHeading
             label: Butter & Blue Collection Board — Title
@@ -47,7 +47,7 @@ content:
             label: Butter & Blue Collection Board — Subtitle ("A collection of fresh botanical prints")
             type: string
           - name: patterns
-            label: Butter & Blue Collection Board — Pattern Tiles (1st = Hero Banner, Next 9 = 3x3 Squares)
+            label: Butter & Blue Collection Board — Pattern Tiles (1st = Hero Banner 1800 × 600 px, Next 9 = Squares 800 × 800 px)
             type: object
             list:
               collapsible:
@@ -55,7 +55,7 @@ content:
                 summary: "{fields.alt}"
             fields:
               - name: image
-                label: Pattern Image
+                label: Pattern Image (Hero = 1800 × 600 px [3:1] | Squares = 800 × 800 px [1:1])
                 type: image
               - name: alt
                 label: Pattern Name / Description
@@ -64,7 +64,7 @@ content:
         label: The Story Behind Butterfly & Daisy Studio — Heading
         type: string
       - name: aboutPhoto
-        label: The Story Behind Butterfly & Daisy Studio — Studio Portrait
+        label: The Story Behind Butterfly & Daisy Studio — Studio Portrait (600 × 750 px, portrait or square)
         type: image
       - name: aboutGreeting
         label: The Story Behind Butterfly & Daisy Studio — Greeting Line ("✿ Hi there. I'm Ellieh. ✿")
