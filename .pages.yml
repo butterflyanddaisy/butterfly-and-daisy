@@ -8,9 +8,45 @@ content:
     path: data/content.json
     type: file
     fields:
-      - name: headline
-        label: Main Headline
+      - name: brandTagline
+        label: Top Tagline
         type: string
-      - name: aboutText
-        label: About Paragraph
+      - name: bannerImage
+        label: Top Banner Pattern
+        type: image
+      - name: collectionEyebrow
+        label: Collection Eyebrow Title
+        type: string
+      - name: collectionHeading
+        label: Collection Main Heading
+        type: string
+      - name: collectionIntro
+        label: Collection Intro Text
+        type: text
+      - name: mockupHero
+        label: Mockup 1 (Large Hero)
+        type: image
+      - name: mockupCoordinate
+        label: Mockup 2 (Coordinate)
+        type: image
+      - name: mockupBlender
+        label: Mockup 3 (Blender)
+        type: image
+      - name: boardHeading
+        label: Pattern Board Title
+        type: string
+      - name: boardSubtitle
+        label: Pattern Board Subtitle
+        type: string
+      - name: aboutHeading
+        label: About Section Heading
+        type: string
+      - name: aboutPhoto
+        label: Studio Portrait Photo
+        type: image
+      - name: aboutGreeting
+        label: About Greeting Line
+        type: string
+      - name: aboutBody
+        label: About Story Paragraphs
         type: text

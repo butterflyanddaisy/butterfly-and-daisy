@@ -17,10 +17,11 @@
 </head>
 
 <body id="top">
-  <div class="brand-header">
+    <div class="brand-header">
     <h1>Butterfly &amp; Daisy Studio</h1>
-    <p>Modern Scandi-inspired repeats designed to bring quiet joy into your home.</p>
+    <p id="brand-tagline">Modern Scandi-inspired repeats designed to bring quiet joy into your home.</p>
   </div>
+
   <header class="site-header">
     <nav class="navbar" aria-label="Main navigation">
       <ul class="nav-links">
@@ -181,6 +182,14 @@
       <p class="copyright">© 2026 Butterfly &amp; Daisy Studio</p>
     </div>
   </footer>
+  <script>
+    fetch('./data/content.json')
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById('brand-tagline').textContent = data.brandTagline;
+      });
+  </script>
+
 </body>
 
 </html>
