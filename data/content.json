@@ -1,14 +1,30 @@
 {
   "brandTagline": "Modern Scandi-inspired repeats designed to bring quiet joy into your home.",
   "bannerImage": "/images/logo-banner.png",
-  "collectionEyebrow": "Butter & Blue",
-  "collectionHeading": "Designs for Everyday Spaces",
-  "collectionIntro": "A Scandinavian-inspired collection of powder-blue florals, buttery-yellow accents and coordinating textures.",
-  "mockupHero": "/images/butter-blue-hero.jpg",
-  "mockupCoordinate": "/images/butter-blue-coordinate.jpg",
-  "mockupBlender": "/images/butter-blue-blender.jpg",
-  "boardHeading": "Butter & Blue",
-  "boardSubtitle": "A collection of fresh botanical prints",
+  "collections": [
+    {
+      "eyebrow": "Butter & Blue",
+      "heading": "Designs for Everyday Spaces",
+      "intro": "A Scandinavian-inspired collection of powder-blue florals, buttery-yellow accents and coordinating textures.",
+      "mockupHero": "/images/butter-blue-hero.jpg",
+      "mockupCoordinate": "/images/butter-blue-coordinate.jpg",
+      "mockupBlender": "/images/butter-blue-blender.jpg",
+      "boardHeading": "Butter & Blue",
+      "boardSubtitle": "A collection of fresh botanical prints",
+      "patterns": [
+        { "image": "/images/butter-blue-hero-01.png", "alt": "Butter and Blue hero botanical floral pattern" },
+        { "image": "/images/butter-blue-coordinate-02.png", "alt": "Butter and Blue coordinate pattern 02" },
+        { "image": "/images/butter-blue-coordinate-03.png", "alt": "Butter and Blue coordinate pattern 03" },
+        { "image": "/images/butter-blue-pattern-04.png", "alt": "Butter and Blue supporting pattern 04" },
+        { "image": "/images/butter-blue-pattern-05.png", "alt": "Butter and Blue supporting pattern 05" },
+        { "image": "/images/butter-blue-pattern-06.png", "alt": "Butter and Blue supporting pattern 06" },
+        { "image": "/images/butter-blue-pattern-07.png", "alt": "Butter and Blue supporting pattern 07" },
+        { "image": "/images/butter-blue-pattern-08.png", "alt": "Butter and Blue supporting pattern 08" },
+        { "image": "/images/butter-blue-pattern-09.png", "alt": "Butter and Blue supporting pattern 09" },
+        { "image": "/images/butter-blue-pattern-10.png", "alt": "Butter and Blue supporting pattern 10" }
+      ]
+    }
+  ],
   "aboutHeading": "The Story Behind Butterfly & Daisy Studio",
   "aboutPhoto": "/images/studio-photo.jpg",
   "aboutGreeting": "✿ Hi there. I'm Ellieh. ✿",

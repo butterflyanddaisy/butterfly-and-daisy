@@ -47,92 +47,24 @@
       </div>
     </nav>
   </header>
-  <div class="brand-banner"><img src="images/logo-banner.png" alt="Butter and Blue botanical pattern banner"
+    <div class="brand-banner"><img id="banner-img" src="images/logo-banner.png" alt="Butter and Blue botanical pattern banner"
       fetchpriority="high"></div>
-  <main>
-    <section class="section mockups-section">
-      <div class="container">
-        <span class="eyebrow">Butter &amp; Blue</span>
-        <h2>Designs for Everyday Spaces</h2>
-        <p class="section-intro">A Scandinavian-inspired collection of powder-blue florals, buttery-yellow accents and
-          coordinating textures.</p>
-        <div class="mockup-grid">
-          <figure class="mockup-card mockup-hero"><img src="images/butter-blue-hero.jpg"
-              alt="Butter and Blue hero design mockup" loading="lazy"></figure>
-          <figure class="mockup-card"><img src="images/butter-blue-coordinate.jpg"
-              alt="Butter and Blue coordinate design mockup" loading="lazy"></figure>
-          <figure class="mockup-card"><img src="images/butter-blue-blender.jpg"
-              alt="Butter and Blue blender design mockup" loading="lazy"></figure>
-        </div>
-      </div>
-    </section>
-    <section id="collections" class="section sales-section" aria-labelledby="sales-heading">
-      <div class="container">
-        <div class="sales-board">
 
-          <h2 id="sales-heading">Butter &amp; Blue</h2>
-          <p class="sales-subtitle">A collection of fresh botanical prints</p>
-
-          <div class="sales-grid">
-            <div class="pattern-tile tile-01 hero-tile">
-              <img src="images/butter-blue-hero-01.png" alt="Butter and Blue hero botanical floral pattern">
-            </div>
-            <div class="pattern-tile tile-02 medium-tile">
-              <img src="images/butter-blue-coordinate-02.png" alt="Butter and Blue coordinate pattern 02">
-            </div>
-            <div class="pattern-tile tile-03 medium-tile">
-              <img src="images/butter-blue-coordinate-03.png" alt="Butter and Blue coordinate pattern 03">
-            </div>
-            <div class="pattern-tile tile-04">
-              <img src="images/butter-blue-pattern-04.png" alt="Butter and Blue supporting pattern 04" loading="lazy">
-            </div>
-            <div class="pattern-tile tile-05">
-              <img src="images/butter-blue-pattern-05.png" alt="Butter and Blue supporting pattern 05" loading="lazy">
-            </div>
-            <div class="pattern-tile tile-06">
-              <img src="images/butter-blue-pattern-06.png" alt="Butter and Blue supporting pattern 06" loading="lazy">
-            </div>
-            <div class="pattern-tile tile-07">
-              <img src="images/butter-blue-pattern-07.png" alt="Butter and Blue supporting pattern 07" loading="lazy">
-            </div>
-            <div class="pattern-tile tile-08">
-              <img src="images/butter-blue-pattern-08.png" alt="Butter and Blue supporting pattern 08" loading="lazy">
-            </div>
-            <div class="pattern-tile tile-09">
-              <img src="images/butter-blue-pattern-09.png" alt="Butter and Blue supporting pattern 09" loading="lazy">
-            </div>
-            <div class="pattern-tile tile-10">
-              <img src="images/butter-blue-pattern-10.png" alt="Butter and Blue supporting pattern 10" loading="lazy">
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
+    <main>
+    <div id="collections"></div>
 
     <section id="about" class="section about-section">
       <div class="container">
-        <h2>The Story Behind Butterfly &amp; Daisy Studio</h2>
+        <h2 id="about-heading">The Story Behind Butterfly &amp; Daisy Studio</h2>
         <div class="about-copy">
-          <img src="images/studio-photo.jpg" alt="Studio portrait" loading="lazy" class="about-photo">
-          <p class="hello">✿ Hi there. I'm Ellieh. ✿</p>
-          <p>Welcome to Butterfly &amp; Daisy Studio. I create fresh botanical surface pattern designs and modern,
-            Scandi-inspired repeats designed to bring quiet joy into your home.</p>
-          <p>My work blends stylized florals with soft, complementing textures and intentional layering.</p>
-          <p>What started as curiosity during an online course in 2020 quickly grew into a creative passion. Today, I
-            have the privilege of designing collections that bring colour, warmth and quiet playfulness into everyday
-            spaces.</p>
-          <p>My style is botanical and gently modern with a hint of whimsy. Nature is my greatest muse. Flowers, leaves,
-            open landscapes and changing seasons continually shape my work alongside Scandinavian folk art and
-            Mid-Century Modern design influences, as well as, contemporary botanical interiors.</p>
-          <p>To bring each repeat to life, I take a mixed-media approach in Adobe Illustrator and Procreate, blending
-            hand-drawn sketches, scanned silhouettes gathered on nature walks and soft watercolour textures. Whether
-            envisioned on wallpaper, fabric, bedding, stationery or soft furnishings, every motif is thoughtfully
-            layered to shine both on its own and within a coordinated collection.</p>
+          <img id="about-photo" src="images/studio-photo.jpg" alt="Studio portrait" loading="lazy" class="about-photo">
+          <p id="about-greeting" class="hello">✿ Hi there. I'm Ellieh. ✿</p>
+          <div id="about-body"></div>
         </div>
       </div>
     </section>
   </main>
+
   <footer class="site-footer">
     <div class="container">
       <h3>Butterfly &amp; Daisy Studio</h3>
@@ -182,13 +114,69 @@
       <p class="copyright">© 2026 Butterfly &amp; Daisy Studio</p>
     </div>
   </footer>
-  <script>
+    <script>
+    const cleanPath = (src) => src ? src.replace(/^\//, '') : '';
+
     fetch('./data/content.json')
-      .then(response => response.json())
+      .then(res => res.json())
       .then(data => {
-        document.getElementById('brand-tagline').textContent = data.brandTagline;
+        if (data.brandTagline) document.getElementById('brand-tagline').textContent = data.brandTagline;
+        if (data.bannerImage) document.getElementById('banner-img').src = cleanPath(data.bannerImage);
+        if (data.aboutHeading) document.getElementById('about-heading').textContent = data.aboutHeading;
+        if (data.aboutPhoto) document.getElementById('about-photo').src = cleanPath(data.aboutPhoto);
+        if (data.aboutGreeting) document.getElementById('about-greeting').textContent = data.aboutGreeting;
+
+        if (data.aboutBody) {
+          document.getElementById('about-body').innerHTML = data.aboutBody
+            .split(/\n\s*\n/)
+            .map(p => `<p>${p}</p>`)
+            .join('');
+        }
+
+        const container = document.getElementById('collections');
+        if (container && Array.isArray(data.collections)) {
+          container.innerHTML = data.collections.map((col, colIndex) => {
+            const tilesHtml = (col.patterns || []).map((pat, idx) => {
+              const num = String(idx + 1).padStart(2, '0');
+              let sizeClass = '';
+              if (idx === 0) sizeClass = ' hero-tile';
+              else if (idx === 1 || idx === 2) sizeClass = ' medium-tile';
+
+              return `
+                <div class="pattern-tile tile-${num}${sizeClass}">
+                  <img src="${cleanPath(pat.image)}" alt="${pat.alt || ''}"${idx > 2 ? ' loading="lazy"' : ''}>
+                </div>`;
+            }).join('');
+
+            return `
+              <section class="section mockups-section">
+                <div class="container">
+                  <span class="eyebrow">${col.eyebrow || ''}</span>
+                  <h2>${col.heading || ''}</h2>
+                  <p class="section-intro">${col.intro || ''}</p>
+                  <div class="mockup-grid">
+                    <figure class="mockup-card mockup-hero"><img src="${cleanPath(col.mockupHero)}" alt="${col.eyebrow || ''} hero design mockup" loading="lazy"></figure>
+                    <figure class="mockup-card"><img src="${cleanPath(col.mockupCoordinate)}" alt="${col.eyebrow || ''} coordinate design mockup" loading="lazy"></figure>
+                    <figure class="mockup-card"><img src="${cleanPath(col.mockupBlender)}" alt="${col.eyebrow || ''} blender design mockup" loading="lazy"></figure>
+                  </div>
+                </div>
+              </section>
+              <section class="section sales-section" aria-labelledby="sales-heading-${colIndex}">
+                <div class="container">
+                  <div class="sales-board">
+                    <h2 id="sales-heading-${colIndex}">${col.boardHeading || ''}</h2>
+                    <p class="sales-subtitle">${col.boardSubtitle || ''}</p>
+                    <div class="sales-grid">
+                      ${tilesHtml}
+                    </div>
+                  </div>
+                </div>
+              </section>`;
+          }).join('');
+        }
       });
   </script>
+
 
 </body>
 
