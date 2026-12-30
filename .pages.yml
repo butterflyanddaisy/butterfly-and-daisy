@@ -4,18 +4,18 @@ media:
 
 content:
   - name: home_page
-    label: Home Page
+    label: Butterfly & Daisy Studio (Home Page)
     path: data/content.json
     type: file
     fields:
       - name: brandTagline
-        label: Top Tagline
+        label: Header — Subtitle ("Modern Scandi-inspired repeats...")
         type: string
       - name: bannerImage
-        label: Top Banner Pattern
+        label: Top 8-Strip Pattern Banner
         type: image
       - name: collections
-        label: Pattern Collections
+        label: Collections & Room Mockups
         type: object
         list:
           collapsible:
@@ -23,31 +23,31 @@ content:
             summary: "{fields.boardHeading}"
         fields:
           - name: eyebrow
-            label: Collection Eyebrow Title
+            label: Designs for Everyday Spaces — Small Top Eyebrow ("Butter & Blue")
             type: string
           - name: heading
-            label: Collection Main Heading
+            label: Designs for Everyday Spaces — Main Heading
             type: string
           - name: intro
-            label: Collection Intro Text
+            label: Designs for Everyday Spaces — Intro Text
             type: text
           - name: mockupHero
-            label: Mockup 1 (Left Square)
+            label: Designs for Everyday Spaces — Left Square Photo
             type: image
           - name: mockupCoordinate
-            label: Mockup 2 (Middle Square)
+            label: Designs for Everyday Spaces — Middle Square Photo
             type: image
           - name: mockupBlender
-            label: Mockup 3 (Right Square)
+            label: Designs for Everyday Spaces — Right Square Photo
             type: image
           - name: boardHeading
-            label: Pattern Board Title
+            label: Butter & Blue Collection Board — Title
             type: string
           - name: boardSubtitle
-            label: Pattern Board Subtitle
+            label: Butter & Blue Collection Board — Subtitle ("A collection of fresh botanical prints")
             type: string
           - name: patterns
-            label: Pattern Tiles (1st = Full-Width Hero, Next 9 = 3x3 Squares)
+            label: Butter & Blue Collection Board — Pattern Tiles (1st = Hero Banner, Next 9 = 3x3 Squares)
             type: object
             list:
               collapsible:
@@ -58,17 +58,17 @@ content:
                 label: Pattern Image
                 type: image
               - name: alt
-                label: Image Description
+                label: Pattern Name / Description
                 type: string
       - name: aboutHeading
-        label: About Section Heading
+        label: The Story Behind Butterfly & Daisy Studio — Heading
         type: string
       - name: aboutPhoto
-        label: Studio Portrait Photo
+        label: The Story Behind Butterfly & Daisy Studio — Studio Portrait
         type: image
       - name: aboutGreeting
-        label: About Greeting Line
+        label: The Story Behind Butterfly & Daisy Studio — Greeting Line ("✿ Hi there. I'm Ellieh. ✿")
         type: string
       - name: aboutBody
-        label: About Story Paragraphs
+        label: The Story Behind Butterfly & Daisy Studio — Story Paragraphs
         type: text
