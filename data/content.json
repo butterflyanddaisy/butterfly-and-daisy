@@ -53,7 +53,60 @@
           "alt": "Butter and Blue supporting pattern 10"
         }
       ]
+    },    {
+      "published": false,
+      "eyebrow": "[Collection Name]",
+      "heading": "Designs for Everyday Spaces",
+      "intro": "A Scandinavian-inspired collection of botanical florals, soft accents and coordinating textures.",
+      "mockupHero": "",
+      "mockupCoordinate": "",
+      "mockupBlender": "",
+      "boardHeading": "[Collection Name] (Draft — Hidden)",
+      "boardSubtitle": "A collection of fresh botanical prints",
+      "patterns": [
+        {
+          "image": "",
+          "alt": "[Collection Name] hero pattern 01"
+        },
+        {
+          "image": "",
+          "alt": "[Collection Name] coordinate pattern 02"
+        },
+        {
+          "image": "",
+          "alt": "[Collection Name] coordinate pattern 03"
+        },
+        {
+          "image": "",
+          "alt": "[Collection Name] supporting pattern 04"
+        },
+        {
+          "image": "",
+          "alt": "[Collection Name] supporting pattern 05"
+        },
+        {
+          "image": "",
+          "alt": "[Collection Name] supporting pattern 06"
+        },
+        {
+          "image": "",
+          "alt": "[Collection Name] supporting pattern 07"
+        },
+        {
+          "image": "",
+          "alt": "[Collection Name] supporting pattern 08"
+        },
+        {
+          "image": "",
+          "alt": "[Collection Name] supporting pattern 09"
+        },
+        {
+          "image": "",
+          "alt": "[Collection Name] supporting pattern 10"
+        }
+      ]
     }
+
   ],
   "aboutHeading": "The Story Behind Butterfly & Daisy Studio",
   "aboutPhoto": "/images/studio-photo.jpg",

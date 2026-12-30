@@ -22,15 +22,22 @@ content:
             collapsed: false
             summary: "{fields.boardHeading}"
         fields:
+          - name: published
+            label: Show on Live Website (Turn OFF to hide while drafting)
+            type: boolean
+            default: false
           - name: eyebrow
             label: Mockups — Eyebrow Title
             type: string
+            default: "[Collection Name]"
           - name: heading
             label: Mockups — Heading
             type: string
+            default: "Designs for Everyday Spaces"
           - name: intro
             label: Mockups — Intro Text
             type: text
+            default: "A Scandinavian-inspired collection of botanical florals, soft accents and coordinating textures."
           - name: mockupHero
             label: Mockups — Left Photo (1000 × 1000 px)
             type: image
@@ -43,9 +50,11 @@ content:
           - name: boardHeading
             label: Collections — Heading
             type: string
+            default: "[Collection Name]"
           - name: boardSubtitle
             label: Collections — Subtitle
             type: string
+            default: "A collection of fresh botanical prints"
           - name: patterns
             label: Collections — Pattern Tiles (1st = Hero 1800 × 600 px, Next 9 = Squares 800 × 800 px)
             type: object
@@ -60,6 +69,7 @@ content:
               - name: alt
                 label: Pattern Name / Description
                 type: string
+                default: "[Collection Name] pattern 0"
       - name: aboutHeading
         label: About Me — Heading
         type: string

@@ -17,7 +17,7 @@
 </head>
 
 <body id="top">
-    <div class="brand-header">
+  <div class="brand-header">
     <h1>Butterfly &amp; Daisy Studio</h1>
     <p id="brand-tagline">Modern Scandi-inspired repeats designed to bring quiet joy into your home.</p>
   </div>
@@ -47,10 +47,10 @@
       </div>
     </nav>
   </header>
-    <div class="brand-banner"><img id="banner-img" src="images/logo-banner.png" alt="Butter and Blue botanical pattern banner"
-      fetchpriority="high"></div>
+  <div class="brand-banner"><img id="banner-img" src="images/logo-banner.png"
+      alt="Butter and Blue botanical pattern banner" fetchpriority="high"></div>
 
-    <main>
+  <main>
     <div id="collections"></div>
 
     <section id="about" class="section about-section">
@@ -114,7 +114,7 @@
       <p class="copyright">© 2026 Butterfly &amp; Daisy Studio</p>
     </div>
   </footer>
-    <script>
+  <script>
     const cleanPath = (src) => src ? src.replace(/^\//, '') : '';
 
     fetch('./data/content.json')
@@ -135,10 +135,11 @@
 
         const container = document.getElementById('collections');
         if (container && Array.isArray(data.collections)) {
-          container.innerHTML = data.collections.map((col, colIndex) => {
+          container.innerHTML = data.collections.filter(col => col.published !== false).map((col, colIndex) => {
             const tilesHtml = (col.patterns || []).map((pat, idx) => {
               const num = String(idx + 1).padStart(2, '0');
               let sizeClass = '';
+
               if (idx === 0) sizeClass = ' hero-tile';
               else if (idx === 1 || idx === 2) sizeClass = ' medium-tile';
 
