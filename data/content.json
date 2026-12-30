@@ -1,6 +1,18 @@
+
 {
   "brandTagline": "Modern Scandi-inspired repeats designed to bring quiet joy into your home.",
   "bannerImage": "/images/logo-banner.png",
+  "navigation": {
+    "showHome": true,
+    "showCollections": true,
+    "showAbout": true,
+    "showPortfolio": false,
+    "showLicensing": false,
+    "showContact": false,
+    "showShop": true
+  },
+
+
   "collections": [
     {
       "eyebrow": "Butter & Blue",

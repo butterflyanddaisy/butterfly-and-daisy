@@ -24,7 +24,7 @@
 
   <header class="site-header">
     <nav class="navbar" aria-label="Main navigation">
-      <ul class="nav-links">
+        <ul id="main-nav" class="nav-links">
         <li><a href="#top">Home</a></li>
         <li><a href="#collections">Collections</a></li>
         <li><a href="#about">About</a></li>
@@ -122,6 +122,20 @@
       .then(data => {
         if (data.brandTagline) document.getElementById('brand-tagline').textContent = data.brandTagline;
         if (data.bannerImage) document.getElementById('banner-img').src = cleanPath(data.bannerImage);
+        if (data.navigation) {
+       const nav = data.navigation;
+       const items = [
+         nav.showHome !== false ? '<li><a href="#top">Home</a></li>' : '',
+         nav.showCollections !== false ? '<li><a href="#collections">Collections</a></li>' : '',
+         nav.showAbout !== false ? '<li><a href="#about">About</a></li>' : '',
+         nav.showPortfolio ? '<li><a href="portfolio.html">Portfolio</a></li>' : '',
+         nav.showLicensing ? '<li><a href="#licensing">Licensing</a></li>' : '',
+         nav.showContact ? '<li><a href="#contact">Contact</a></li>' : '',
+         nav.showShop !== false ? '<li><a href="https://www.spoonflower.com/en/shop/artists/butterflyanddaisy" target="_blank" rel="noopener noreferrer">Shop</a></li>' : ''
+       ];
+       document.getElementById('main-nav').innerHTML = items.join('');
+     }
+
         if (data.aboutHeading) document.getElementById('about-heading').textContent = data.aboutHeading;
         if (data.aboutPhoto) document.getElementById('about-photo').src = cleanPath(data.aboutPhoto);
         if (data.aboutGreeting) document.getElementById('about-greeting').textContent = data.aboutGreeting;

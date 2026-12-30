@@ -14,6 +14,32 @@ content:
       - name: bannerImage
         label: Banner (2400 × 650 px)
         type: image
+      - name: navigation
+        label: Top Navigation Links (Show / Hide)
+        type: object
+        fields:
+          - name: showHome
+            label: Show "Home"
+            type: boolean
+          - name: showCollections
+            label: Show "Collections"
+            type: boolean
+          - name: showAbout
+            label: Show "About"
+            type: boolean
+          - name: showPortfolio
+            label: Show "Portfolio"
+            type: boolean
+          - name: showLicensing
+            label: Show "Licensing"
+            type: boolean
+          - name: showContact
+            label: Show "Contact"
+            type: boolean
+          - name: showShop
+            label: Show "Shop"
+            type: boolean
+
       - name: collections
         label: Mockups & Collections
         type: object
