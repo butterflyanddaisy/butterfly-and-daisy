@@ -1,0 +1,44 @@
+{
+  "showHero": true,
+  "heroEyebrow": "Licensing Portfolio",
+  "heroHeading": "Surface Pattern Collections",
+  "heroIntro": "A curated portfolio of botanical and Scandinavian-inspired collections designed for fabric, wallpaper, stationery, giftware and home décor.",
+  "featured": {
+    "show": true,
+    "eyebrow": "Featured Collection",
+    "title": "Butter & Blue",
+    "boardImage": "",
+    "boardPlaceholderTitle": "Butter & Blue",
+    "boardPlaceholderSubtitle": "Collection Board — Coming Soon",
+    "intro": "A coordinated collection inspired by gentle botanical forms, powder blue florals and buttery yellow accents.",
+    "cards": [
+      { "title": "Hero Print", "description": "Primary statement pattern.", "image": "" },
+      { "title": "Coordinate", "description": "Supporting collection pattern.", "image": "" },
+      { "title": "Blender", "description": "Texture and scale-building coordinate.", "image": "" }
+    ]
+  },
+  "inDevelopment": {
+    "show": true,
+    "eyebrow": "Future Collections",
+    "heading": "In Development",
+    "items": [
+      { "title": "Scattered Blooms", "description": "Tossed florals and coordinating textures.", "image": "" },
+      { "title": "Daisy Meadow", "description": "Inspired by wildflowers and open meadows.", "image": "" },
+      { "title": "Secret Garden", "description": "Botanical motifs and layered decorative details.", "image": "" },
+      { "title": "Autumn Hedgerow", "description": "Warm seasonal palettes and natural textures.", "image": "" }
+    ]
+  },
+  "licensing": {
+    "show": true,
+    "eyebrow": "Licensing Categories",
+    "heading": "Available For Licensing",
+    "categories": [
+      { "id": "fabric", "title": "Fabric", "description": "Quilting cottons, apparel fabrics, home textiles and fabric collections." },
+      { "id": "wallpaper", "title": "Wallpaper", "description": "Residential and commercial wallcoverings designed for interiors." },
+      { "id": "homedecor", "title": "Home Décor", "description": "Cushions, bedding, kitchen textiles and decorative accessories." },
+      { "id": "stationery", "title": "Stationery", "description": "Greeting cards, journals, wrapping paper and paper goods." },
+      { "id": "giftware", "title": "Giftware", "description": "Licensable artwork suitable for gifting and lifestyle products." },
+      { "id": "mockups", "title": "Mockups & Lookbooks", "description": "Collection presentations, room scenes and product mockups currently in development." }
+    ]
+  }
+}

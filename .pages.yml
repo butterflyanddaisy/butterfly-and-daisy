@@ -108,3 +108,114 @@ content:
       - name: aboutBody
         label: About Me — Story Paragraphs
         type: text
+  - name: portfolio_page
+    label: Portfolio Page (Hidden)
+    path: data/portfolio.json
+    type: file
+    fields:
+      - name: showHero
+        label: Show Hero Section
+        type: boolean
+      - name: heroEyebrow
+        label: Hero Eyebrow
+        type: string
+      - name: heroHeading
+        label: Hero Main Heading
+        type: string
+      - name: heroIntro
+        label: Hero Intro Paragraph
+        type: text
+      - name: featured
+        label: Featured Collection
+        type: object
+        fields:
+          - name: show
+            label: Show Featured Collection Section
+            type: boolean
+          - name: eyebrow
+            label: Section Eyebrow
+            type: string
+          - name: title
+            label: Collection Name
+            type: string
+          - name: boardImage
+            label: Collection Board Image (Optional)
+            type: image
+          - name: boardPlaceholderTitle
+            label: Placeholder Box Title
+            type: string
+          - name: boardPlaceholderSubtitle
+            label: Placeholder Box Subtitle
+            type: string
+          - name: intro
+            label: Collection Description
+            type: text
+          - name: cards
+            label: Featured Pattern Cards
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Card Title
+                type: string
+              - name: description
+                label: Card Description
+                type: text
+              - name: image
+                label: Card Image (Optional)
+                type: image
+      - name: inDevelopment
+        label: In Development Collections
+        type: object
+        fields:
+          - name: show
+            label: Show "In Development" Section
+            type: boolean
+          - name: eyebrow
+            label: Section Eyebrow
+            type: string
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: items
+            label: Upcoming Collection Cards
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Collection Title
+                type: string
+              - name: description
+                label: Collection Description
+                type: text
+              - name: image
+                label: Preview Image (Optional)
+                type: image
+      - name: licensing
+        label: Available For Licensing
+        type: object
+        fields:
+          - name: show
+            label: Show "Available For Licensing" Section
+            type: boolean
+          - name: eyebrow
+            label: Section Eyebrow
+            type: string
+          - name: heading
+            label: Section Heading
+            type: string
+          - name: categories
+            label: Licensing Categories
+            type: object
+            list: true
+            fields:
+              - name: id
+                label: Anchor ID (e.g. fabric, wallpaper)
+                type: string
+              - name: title
+                label: Category Title
+                type: string
+              - name: description
+                label: Category Description
+                type: text
+
