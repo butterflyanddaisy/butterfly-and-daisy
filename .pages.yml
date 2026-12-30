@@ -17,7 +17,10 @@ content:
       - name: collections
         label: Pattern Collections
         type: object
-        list: true
+        list:
+          collapsible:
+            collapsed: false
+            summary: "{fields.boardHeading}"
         fields:
           - name: eyebrow
             label: Collection Eyebrow Title
@@ -29,13 +32,13 @@ content:
             label: Collection Intro Text
             type: text
           - name: mockupHero
-            label: Mockup 1 (Large Hero)
+            label: Mockup 1 (Left Square)
             type: image
           - name: mockupCoordinate
-            label: Mockup 2 (Coordinate)
+            label: Mockup 2 (Middle Square)
             type: image
           - name: mockupBlender
-            label: Mockup 3 (Blender)
+            label: Mockup 3 (Right Square)
             type: image
           - name: boardHeading
             label: Pattern Board Title
@@ -44,9 +47,12 @@ content:
             label: Pattern Board Subtitle
             type: string
           - name: patterns
-            label: Pattern Tiles
+            label: Pattern Tiles (1st = Full-Width Hero, Next 9 = 3x3 Squares)
             type: object
-            list: true
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.alt}"
             fields:
               - name: image
                 label: Pattern Image
