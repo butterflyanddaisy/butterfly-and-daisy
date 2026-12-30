@@ -1,0 +1,16 @@
+media:
+  input: images
+  output: /images
+
+content:
+  - name: home_page
+    label: Home Page
+    path: data/content.json
+    type: file
+    fields:
+      - name: headline
+        label: Main Headline
+        type: string
+      - name: aboutText
+        label: About Paragraph
+        type: text
