@@ -1,4 +1,3 @@
-
 {
   "brandTagline": "Modern Scandi-inspired repeats designed to bring quiet joy into your home.",
   "bannerImage": "/images/logo-banner.png",
@@ -6,13 +5,11 @@
     "showHome": true,
     "showCollections": true,
     "showAbout": true,
-    "showPortfolio": false,
+    "showPortfolio": true,
     "showLicensing": false,
     "showContact": false,
     "showShop": true
   },
-
-
   "collections": [
     {
       "published": true,
