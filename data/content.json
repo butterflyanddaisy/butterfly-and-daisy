@@ -108,5 +108,32 @@
   "aboutHeading": "The Story Behind Butterfly & Daisy Studio",
   "aboutPhoto": "/images/studio-photo.jpg",
   "aboutGreeting": "✿ Hi there. I'm Ellieh. ✿",
-  "aboutBody": "Welcome to Butterfly & Daisy Studio. I create fresh botanical surface pattern designs and modern, Scandi-inspired repeats designed to bring quiet joy into your home.\n\nMy work blends stylized florals with soft, complementing textures and intentional layering.\n\nWhat started as curiosity during an online course in 2020 quickly grew into a creative passion. Today, I have the privilege of designing collections that bring colour, warmth and quiet playfulness into everyday spaces.\n\nMy style is botanical and gently modern with a hint of whimsy. Nature is my greatest muse. Flowers, leaves, open landscapes and changing seasons continually shape my work alongside Scandinavian folk art and Mid-Century Modern design influences.\n\nTo bring each repeat to life, I take a mixed-media approach in Adobe Illustrator and Procreate, blending hand-drawn sketches, scanned silhouettes gathered on nature walks and soft watercolour textures. Whether envisioned on wallpaper, fabric, bedding, stationery or soft furnishings, every motif is thoughtfully layered to shine both on its own and within a coordinated collection."
+  "aboutBody": "Welcome to Butterfly & Daisy Studio. I create fresh botanical surface pattern designs and modern, Scandi-inspired repeats designed to bring quiet joy into your home.\n\nMy work blends stylized florals with soft, complementing textures and intentional layering.\n\nWhat started as curiosity during an online course in 2020 quickly grew into a creative passion. Today, I have the privilege of designing collections that bring colour, warmth and quiet playfulness into everyday spaces.\n\nMy style is botanical and gently modern with a hint of whimsy. Nature is my greatest muse. Flowers, leaves, open landscapes and changing seasons continually shape my work alongside Scandinavian folk art and Mid-Century Modern design influences.\n\nTo bring each repeat to life, I take a mixed-media approach in Adobe Illustrator and Procreate, blending hand-drawn sketches, scanned silhouettes gathered on nature walks and soft watercolour textures. Whether envisioned on wallpaper, fabric, bedding, stationery or soft furnishings, every motif is thoughtfully layered to shine both on its own and within a coordinated collection.",
+
+  "contactSection": {
+    "show": true,
+    "eyebrow": "LET'S WORK TOGETHER",
+    "heading": "Get In Touch",
+    "contactForm": {
+      "show": true,
+      "title": "Contact the Studio",
+      "description": "Interested in licensing a collection, requesting the full lookbook, or discussing a collaboration?",
+      "formAction": "",
+      "namePlaceholder": "Your Name",
+      "emailPlaceholder": "Your Email Address",
+      "messagePlaceholder": "Tell me about your project...",
+      "buttonText": "Send Message",
+      "footerNote": "Licensing • Collaboration • Wholesale • Press"
+    },
+    "newsletterForm": {
+      "show": true,
+      "title": "A Quiet Note From Denmark",
+      "description": "Occasional studio updates, new collections, sketchbook peeks and shop news.",
+      "formAction": "",
+      "namePlaceholder": "First Name",
+      "emailPlaceholder": "Your Email Address",
+      "buttonText": "Subscribe",
+      "footerNote": "No spam. Unsubscribe anytime."
+    }
+  }
 }

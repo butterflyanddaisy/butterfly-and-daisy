@@ -63,6 +63,8 @@
         </div>
       </div>
     </section>
+
+    <section id="contact" class="section contact-section"></section>
   </main>
 
   <footer class="site-footer">
@@ -189,6 +191,54 @@
               </section>`;
           }).join('');
         }
+                const contactEl = document.getElementById('contact');
+        if (contactEl && data.contactSection) {
+          const cs = data.contactSection;
+          if (cs.show === false) {
+            contactEl.style.display = 'none';
+          } else {
+            const c = cs.contactForm || {};
+            const n = cs.newsletterForm || {};
+
+            const leftHtml = c.show === false ? '' : `
+              <div class="contact-col">
+                <h3>${c.title || ''}</h3>
+                <p class="contact-desc">${c.description || ''}</p>
+                <form class="studio-form" action="${c.formAction || '#'}" method="POST">
+                  <input type="text" name="name" placeholder="${c.namePlaceholder || 'Your Name'}" required>
+                  <input type="email" name="email" placeholder="${c.emailPlaceholder || 'Your Email Address'}" required>
+                  <textarea name="message" rows="4" placeholder="${c.messagePlaceholder || 'Tell me about your project...'}" required></textarea>
+                  <button type="submit" class="btn-outline">${c.buttonText || 'Send Message'}</button>
+                </form>
+                <p class="contact-note">${c.footerNote || ''}</p>
+              </div>`;
+
+            const rightHtml = n.show === false ? '' : `
+              <div class="contact-col">
+                <h3>${n.title || ''}</h3>
+                <p class="contact-desc">${n.description || ''}</p>
+                <form class="studio-form" action="${n.formAction || '#'}" method="POST">
+                  <input type="text" name="first_name" placeholder="${n.namePlaceholder || 'First Name'}">
+                  <input type="email" name="email" placeholder="${n.emailPlaceholder || 'Your Email Address'}" required>
+                  <button type="submit" class="btn-outline">${n.buttonText || 'Subscribe'}</button>
+                </form>
+                <p class="contact-note">${n.footerNote || ''}</p>
+              </div>`;
+
+            contactEl.innerHTML = `
+              <div class="container">
+                <div class="contact-header">
+                  <span class="eyebrow">${cs.eyebrow || ''}</span>
+                  <h2>${cs.heading || ''}</h2>
+                </div>
+                <div class="contact-grid">
+                  ${leftHtml}
+                  ${rightHtml}
+                </div>
+              </div>`;
+          }
+        }
+
       });
   </script>
 

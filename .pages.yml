@@ -108,6 +108,79 @@ content:
       - name: aboutBody
         label: About Me — Story Paragraphs
         type: text
+      - name: contactSection
+        label: Get In Touch Section (Bottom)
+        type: object
+        fields:
+          - name: show
+            label: Show Entire "Get In Touch" Section
+            type: boolean
+          - name: eyebrow
+            label: Section Eyebrow
+            type: string
+          - name: heading
+            label: Section Main Heading
+            type: string
+          - name: contactForm
+            label: Left Column — Contact the Studio
+            type: object
+            fields:
+              - name: show
+                label: Show Contact Form
+                type: boolean
+              - name: title
+                label: Column Heading
+                type: string
+              - name: description
+                label: Intro Text
+                type: text
+              - name: formAction
+                label: Form Action URL (e.g. Formspree or Web3Forms link)
+                type: string
+              - name: namePlaceholder
+                label: Name Field Placeholder
+                type: string
+              - name: emailPlaceholder
+                label: Email Field Placeholder
+                type: string
+              - name: messagePlaceholder
+                label: Message Box Placeholder
+                type: string
+              - name: buttonText
+                label: Button Label
+                type: string
+              - name: footerNote
+                label: Small Text Under Button
+                type: string
+          - name: newsletterForm
+            label: Right Column — Newsletter Signup
+            type: object
+            fields:
+              - name: show
+                label: Show Newsletter Form
+                type: boolean
+              - name: title
+                label: Column Heading
+                type: string
+              - name: description
+                label: Intro Text
+                type: text
+              - name: formAction
+                label: Newsletter Form Action URL (MailerLite, Flodesk, etc.)
+                type: string
+              - name: namePlaceholder
+                label: Name Field Placeholder
+                type: string
+              - name: emailPlaceholder
+                label: Email Field Placeholder
+                type: string
+              - name: buttonText
+                label: Button Label
+                type: string
+              - name: footerNote
+                label: Small Text Under Button
+                type: string
+
   - name: portfolio_page
     label: Portfolio Page (Hidden)
     path: data/portfolio.json
