@@ -5,9 +5,9 @@
     "showHome": true,
     "showCollections": true,
     "showAbout": true,
-    "showPortfolio": true,
+    "showPortfolio": false,
     "showLicensing": false,
-    "showContact": false,
+    "showContact": true,
     "showShop": true
   },
   "collections": [
