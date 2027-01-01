@@ -13,7 +13,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="css/style.css?v=7">
 </head>
 
 <body id="top">
@@ -254,7 +254,10 @@
         const target = document.getElementById('collection-boards') || document.querySelector('.sales-section');
         if (target) {
           e.preventDefault();
-          const topPos = target.offsetTop - 70;
+          const header = document.querySelector('.site-header');
+          const offset = (header ? header.offsetHeight : 70) + 12;
+          const topPos = target.getBoundingClientRect().top + window.scrollY - offset;
+
           window.scrollTo({ top: topPos, behavior: 'smooth' });
           document.documentElement.scrollTop = topPos;
           document.body.scrollTop = topPos;

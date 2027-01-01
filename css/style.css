@@ -777,3 +777,12 @@ html {
     padding: 2.75rem 0;
   }
 }
+.sales-section {
+  margin-bottom: 4rem;
+}
+
+@media (max-width: 899px) {
+  .sales-section {
+    margin-bottom: 2.5rem;
+  }
+}
