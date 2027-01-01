@@ -128,7 +128,7 @@
        const nav = data.navigation;
        const items = [
          nav.showHome !== false ? '<li><a href="#top">Home</a></li>' : '',
-         nav.showCollections !== false ? '<li><a href="#collections-boards">Collections</a></li>' : '',
+         nav.showCollections !== false ? '<li><a href="#collection-boards">Collections</a></li>' : '',
          nav.showAbout !== false ? '<li><a href="#about">About</a></li>' : '',
          nav.showPortfolio ? '<li><a href="portfolio.html">Portfolio</a></li>' : '',
          nav.showLicensing ? '<li><a href="#licensing">Licensing</a></li>' : '',
@@ -246,17 +246,22 @@
         }
 
       });
-              document.addEventListener('click', (e) => {
-      const link = e.target.closest('a[href="#collection-boards"], a[href="#collections"]');
+                  document.getElementById('main-nav').addEventListener('click', (e) => {
+      const link = e.target.closest('a');
       if (!link) return;
-      const target = document.getElementById('collection-boards') || document.querySelector('.sales-section');
-      if (target) {
-        e.preventDefault();
-        const headerOffset = 80;
-        const y = target.getBoundingClientRect().top + window.scrollY - headerOffset;
-        window.scrollTo({ top: y, behavior: 'smooth' });
+      const href = link.getAttribute('href');
+      if (href === '#collection-boards' || href === '#collections') {
+        const target = document.getElementById('collection-boards') || document.querySelector('.sales-section');
+        if (target) {
+          e.preventDefault();
+          const topPos = target.offsetTop - 70;
+          window.scrollTo({ top: topPos, behavior: 'smooth' });
+          document.documentElement.scrollTop = topPos;
+          document.body.scrollTop = topPos;
+        }
       }
     });
+
 
   </script>
 
