@@ -786,3 +786,16 @@ html {
     margin-bottom: 2.5rem;
   }
 }
+/* Outlined CTA Pill for External Shop Link */
+.nav-links li:last-child a {
+  background: transparent;
+  color: #46535e;
+  border: 1.5px solid #46535e;
+  padding: 0.4rem 1.15rem;
+  border-radius: 999px;
+}
+
+.nav-links li:last-child a:hover {
+  background: #46535e;
+  color: #ffffff;
+}
