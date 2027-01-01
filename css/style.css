@@ -809,7 +809,7 @@ html {
 .bd-lightbox {
   position: fixed;
   inset: 0;
-  background: rgba(216, 229, 238, 0.96);
+  background: rgba(255, 255, 255, 0.97);
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
   display: none;
