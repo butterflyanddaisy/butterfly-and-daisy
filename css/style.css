@@ -799,3 +799,57 @@ html {
   background: #46535e;
   color: #ffffff;
 }
+/* =========================================
+   TAP-TO-ENLARGE MOCKUP LIGHTBOX
+========================================= */
+.mockup-card {
+  cursor: zoom-in;
+}
+
+.bd-lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(34, 41, 47, 0.9);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 24px 16px calc(24px + env(safe-area-inset-bottom));
+  z-index: 9999;
+}
+
+.bd-lightbox.open {
+  display: flex;
+}
+
+.bd-lightbox img {
+  max-width: 92vw;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+}
+
+.bd-lightbox-caption {
+  color: #faf9f6;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  margin-top: 14px;
+  text-align: center;
+  max-width: 90vw;
+}
+
+.bd-lightbox-close {
+  position: absolute;
+  top: calc(16px + env(safe-area-inset-top));
+  right: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #faf9f6;
+  font-size: 1.5rem;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  cursor: pointer;
+  line-height: 1;
+}
