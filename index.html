@@ -246,13 +246,15 @@
         }
 
       });
-          document.addEventListener('click', (e) => {
-      const link = e.target.closest('a[href="#collection-boards"]');
+              document.addEventListener('click', (e) => {
+      const link = e.target.closest('a[href="#collection-boards"], a[href="#collections"]');
       if (!link) return;
       const target = document.getElementById('collection-boards') || document.querySelector('.sales-section');
       if (target) {
         e.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const headerOffset = 80;
+        const y = target.getBoundingClientRect().top + window.scrollY - headerOffset;
+        window.scrollTo({ top: y, behavior: 'smooth' });
       }
     });
 
