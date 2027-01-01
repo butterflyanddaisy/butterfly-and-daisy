@@ -669,3 +669,79 @@ h3 {
     display: none;
   }
 }
+/* =========================================
+   WIDER DESKTOP CONTAINER & PATTERN GRID
+========================================= */
+@media (min-width: 900px) {
+  .container,
+  .collection-card,
+  .featured-collection,
+  .section > div {
+    max-width: 1160px !important;
+    width: 92% !important;
+  }
+
+  .pattern-grid,
+  .collection-grid,
+  .portfolio-grid {
+    max-width: 100% !important;
+  }
+}
+/* =========================================
+   WIDER DESKTOP BOARD & TWO-COLUMN HEADER
+========================================= */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (min-width: 900px) {
+  .sales-section .container {
+    max-width: 1240px;
+    width: 94%;
+  }
+
+  .sales-board {
+    max-width: 100%;
+    padding: 3.5rem 3.5rem 4rem;
+  }
+
+  .sales-header {
+    display: grid;
+    grid-template-columns: 1fr 1.45fr;
+    gap: 3.5rem;
+    align-items: center;
+    text-align: left;
+    margin-bottom: 2.75rem;
+  }
+
+  .sales-title-col h2 {
+    margin: 0 0 0.4rem;
+    font-size: 2.6rem;
+  }
+
+  .sales-title-col .sales-subtitle {
+    margin: 0;
+  }
+
+  .sales-desc-col p {
+    margin: 0;
+    color: #556068;
+    line-height: 1.75;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 899px) {
+  .sales-header {
+    text-align: center;
+    margin-bottom: 1.75rem;
+  }
+
+  .sales-desc-col p {
+    margin: 1rem auto 0;
+    max-width: 540px;
+    color: #556068;
+    line-height: 1.65;
+    font-size: 0.95rem;
+  }
+}

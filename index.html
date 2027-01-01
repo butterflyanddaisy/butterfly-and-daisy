@@ -13,7 +13,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 
 <body id="top">
@@ -128,7 +128,7 @@
        const nav = data.navigation;
        const items = [
          nav.showHome !== false ? '<li><a href="#top">Home</a></li>' : '',
-         nav.showCollections !== false ? '<li><a href="#collections">Collections</a></li>' : '',
+         nav.showCollections !== false ? '<li><a href="#collections-boards">Collections</a></li>' : '',
          nav.showAbout !== false ? '<li><a href="#about">About</a></li>' : '',
          nav.showPortfolio ? '<li><a href="portfolio.html">Portfolio</a></li>' : '',
          nav.showLicensing ? '<li><a href="#licensing">Licensing</a></li>' : '',
@@ -178,17 +178,23 @@
                   </div>
                 </div>
               </section>
-              <section class="section sales-section" aria-labelledby="sales-heading-${colIndex}">
-                <div class="container">
-                  <div class="sales-board">
-                    <h2 id="sales-heading-${colIndex}">${col.boardHeading || ''}</h2>
-                    <p class="sales-subtitle">${col.boardSubtitle || ''}</p>
-                    <div class="sales-grid">
-                      ${tilesHtml}
-                    </div>
-                  </div>
-                </div>
-              </section>`;
+              <section ${colIndex === 0 ? 'id="collection-boards"' : ''} class="section sales-section" aria-labelledby="sales-heading-${colIndex}">
+             <div class="container">
+               <div class="sales-board">
+                 <div class="sales-header">
+                   <div class="sales-title-col">
+                     <h2 id="sales-heading-${colIndex}">${col.boardHeading || ''}</h2>
+                     <p class="sales-subtitle">${col.boardSubtitle || ''}</p>
+                   </div>
+                   ${col.boardDescription ? `<div class="sales-desc-col"><p>${col.boardDescription}</p></div>` : ''}
+                 </div>
+                 <div class="sales-grid">
+                   ${tilesHtml}
+                 </div>
+               </div>
+             </div>
+           </section>`;
+
           }).join('');
         }
                 const contactEl = document.getElementById('contact');

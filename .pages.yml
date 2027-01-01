@@ -81,6 +81,10 @@ content:
             label: Collections — Subtitle
             type: string
             default: "A collection of fresh botanical prints"
+          - name: boardDescription
+            label: Collection Story / Description (Right Column)
+            type: text
+
           - name: patterns
             label: Collections — Pattern Tiles (1st = Hero 1800 × 600 px, Next 9 = Squares 800 × 800 px)
             type: object
