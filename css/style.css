@@ -809,7 +809,9 @@ html {
 .bd-lightbox {
   position: fixed;
   inset: 0;
-  background: rgba(34, 41, 47, 0.9);
+  background: rgba(216, 229, 238, 0.96);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
   display: none;
   align-items: center;
   justify-content: center;
@@ -827,13 +829,14 @@ html {
   max-height: 80vh;
   object-fit: contain;
   border-radius: 12px;
-  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 16px 48px rgba(70, 83, 94, 0.18);
 }
 
 .bd-lightbox-caption {
-  color: #faf9f6;
+  color: #46535e;
   font-family: 'Cormorant Garamond', serif;
-  font-size: 1.35rem;
+  font-size: 1.4rem;
+  font-weight: 600;
   margin-top: 14px;
   text-align: center;
   max-width: 90vw;
@@ -843,9 +846,9 @@ html {
   position: absolute;
   top: calc(16px + env(safe-area-inset-top));
   right: 20px;
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  color: #faf9f6;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid #46535e;
+  color: #46535e;
   font-size: 1.5rem;
   width: 42px;
   height: 42px;
@@ -853,3 +856,4 @@ html {
   cursor: pointer;
   line-height: 1;
 }
+
