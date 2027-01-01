@@ -757,3 +757,23 @@ html {
     font-size: 0.98rem;
   }
 }
+/* =========================================
+   FULL-WIDTH COLLECTION BANDS
+========================================= */
+.sales-section {
+  width: 100%;
+  background-color: #e8f0f6;
+  padding: 4.5rem 0;
+}
+
+.sales-board {
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(70, 83, 94, 0.08);
+}
+
+@media (max-width: 899px) {
+  .sales-section {
+    padding: 2.75rem 0;
+  }
+}
