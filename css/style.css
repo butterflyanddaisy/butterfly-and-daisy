@@ -856,19 +856,3 @@ html {
   cursor: pointer;
   line-height: 1;
 }
-/* Full-Width Mist-Blue Band Behind Top Pattern Banner */
-.brand-banner {
-  width: 100%;
-  max-width: 100%;
-  background-color: #edf0f2;
-  padding: 2.25rem 1.5rem;
-  display: flex;
-  justify-content: center;
-}
-
-.brand-banner img {
-  max-width: 1120px;
-  width: 100%;
-  height: auto;
-}
-
