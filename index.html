@@ -119,7 +119,8 @@
   <script>
     const cleanPath = (src) => src ? src.replace(/^\//, '') : '';
 
-    fetch('./data/content.json')
+    fetch('./data/content.json?t=' + Date.now())
+
       .then(res => res.json())
       .then(data => {
         if (data.brandTagline) document.getElementById('brand-tagline').textContent = data.brandTagline;
